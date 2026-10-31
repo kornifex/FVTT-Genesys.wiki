@@ -5,6 +5,7 @@ This system implements [EDGE Studio](https://edge-studio.net/)'s Genesys rolepla
 To install the system or switch an existing table to it, see the [README](https://github.com/kornifex/FVTT-Genesys#readme).
 
 ## Pages
+- [[Changes since the fork|Changes-since-the-fork]]: what changed for players and GMs since this fork took over the system.
 - [[Dice Pool Modification Glyphs|Dice-Pool-Modification-Glyphs]]: the glyphs that add dice or symbols to a dice pool, or upgrade and downgrade its dice.
 
 ## Help
