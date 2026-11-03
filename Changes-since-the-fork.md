@@ -6,12 +6,13 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Detached windows** (0.5.0): on Foundry v14, a sheet and the Dice Roller work detached into their own window.
 
 ## Dice and checks
-- **Difficulty in the Dice Prompt** (0.5.0): the roller can change the check's Difficulty. It starts from what asks for the check (a check link, a Critical Injury's severity), or from the world's default difficulty. Pool Modifications apply on top of it, and removing a die by hand doesn't lower it.
+- **Difficulty in the Dice Prompt** (0.5.0): the roller can change the check's Difficulty. It starts from what asks for the check (a check link, a Critical Injury's severity), or from the world's default difficulty. Pool Modifications apply on top of it, and removing a die by hand doesn't lower it. It is picked by clicking one of five dice, and the level's name shows beside it.
 - **Dice Roller button** (0.5.0): the chat controls have a button that opens the Dice Roller, like the `/gendr` command.
 - **Silhouette** (0.5.0): characters and Adversaries have a Silhouette, 1 by default. An attack against a target two or more points larger is one difficulty easier, and against a target two or more points smaller, one difficulty harder.
 - **Unranked Skill Checks** (0.3.0 for Adversaries, 0.4.0 for every actor): an actor can roll a skill of the Skills Compendium it doesn't have. The dice come from the skill's characteristic alone, but Pool Modifications for that skill still apply. The Dice Prompt lists it as "Unranked".
 - **Check links** (0.4.0): the links of the `@check` enricher roll from journal entries, chat messages and item sheets. When a link upgrades a difficulty with no Difficulty die left to upgrade, a Difficulty die is added.
 - **Pool Modifications** (0.4.0): they apply to every initiative roll, and update when the characteristic changes in the Dice Prompt. In 0.5.0, each one turns on and off alone, even when another effect has the same name.
+- **Pool Modification sources** (0.5.0): in the Dice Prompt, the name of a Pool Modification that comes from a talent, an item or an effect opens its sheet, without closing the prompt. Manual Changes come below the effects' modifications, and always show.
 - **Uncoupled skills** (0.4.0): under the Uncoupling Skills from Characteristics rule, every skill check rolls with a characteristic.
 - **Hand-typed formulas** (0.3.1): a formula that repeats a die, such as `2da + 1da`, keeps the symbols of every term.
 
@@ -39,13 +40,14 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Character Creation** (0.4.0): characteristics can only be raised before the first XP award, and a skill rank bought then can't go above 2. A characteristic is raised from its base rating, without its Active Effects.
 - **Talents** (0.4.0): ranking up a talent from the Talents tab checks the XP and the Talent Pyramid. A talent's tier stays from 1 to 5.
 - **Super-characteristics** (0.4.0): a character can't mark a third one.
-- **Experience Journal** (0.5.0): undoing any entry asks for confirmation first.
+- **Skills** (0.5.0): a skill's icon opens its sheet, to read its description, on the character and Adversary sheets; its name still rolls the check.
+- **Experience Journal** (0.5.0): undoing any entry asks for confirmation first, and says what the undo changes and the XP it gives back or takes. A talent purchase recorded without a link to its talent (very old sheets) is linked to it when the character has only one talent of that name.
 - **Archetype and Career** (0.4.0): a skill added to a character becomes a career skill when their Career lists it, and removing an archetype deletes only the items it granted. In 0.5.0, a refused Archetype or Career says why, and the Career can be removed only while it can be replaced.
 - **Wounds** (0.4.0): a token bar change never goes below 0, and a character's wounds stay at twice their threshold or less.
 - **Critical Injuries** (0.4.0): Formidable injuries and critical hits show on the sheets.
 
 ## Vehicles
-- **Crew** (0.4.0): deleting a vehicle with its crew, or a crew member of a deleted unlinked token, no longer raises errors. The vehicle's Skills tab updates when its Roles or its crew's skills change.
+- **Crew** (0.4.0): deleting a vehicle with its crew, or a crew member of a deleted unlinked token, no longer raises errors. The vehicle's Skills tab updates when its Roles or its crew's skills change. In 0.5.0, an actor dropped on a passenger goes before that passenger.
 
 ## House rules and settings
 - **Ignore Talent Pyramid** (0.3.0): a world setting that lifts the Talent Pyramid. In 0.4.0 it also hides the pyramid summary, and asks for a reload when it changes.
@@ -55,9 +57,16 @@ This page lists what changed for players and GMs since this fork took over the s
 ## Look and feel
 - **Palette** (0.3.0): the system's colors are CSS custom properties (`--genesys-<name>`) that a world or a module can override.
 - **Icons** (0.3.1): the system only uses FontAwesome Free icons, so a few sheet icons changed (injuries, inventory, weapons, careers).
-- **Descriptions** (0.5.0): an expanded row shows its whole description, however long, and a Combat tab row opens its description from a chevron.
+- **Descriptions** (0.5.0): an expanded row shows its whole description, however long, and a Combat tab or Talents tab row opens its description from a chevron. Descriptions, Pool Modifications and a Container's contents fold in one quick motion.
+- **Sheet height** (0.5.0): a sheet opens at its content's height, and an item sheet at three quarters of the screen at most, then scrolls.
+- **Story Point tracker** (0.5.0): the Player and GM pools are one pill at the top, beside the sidebar. The GM's count input closes on the same number.
+- **Text editor** (0.5.0): sheets edit rich text in Foundry's own editor (toolbar, edit button on hover, Ctrl+S).
+- **Confirmations** (0.5.0): deleting an item or lowering a skill asks first.
+- **Skills tab** (0.5.0): the skill categories are laid out in columns, top to bottom.
+- **Headings** (0.4.0 and 0.5.0): rich-text headings look like Foundry's AppV1 windows. In 0.5.0, h3 and h4 have a thin rule below them in sheets, chat cards and journal text pages, and h4 is a little larger than the text.
+- **Dice and links in text** (0.5.0): core dice (`/r 6d6`) keep Foundry's digits, Genesys glyphs are centred on the text's capitals, and content links on two lines no longer overlap.
 - **Minimized sheets** (0.4.0): a minimized sheet collapses to its header.
-- **Translations** (0.3.0 and 0.5.0): the French translation is improved, and strings that showed raw are localized.
+- **Translations** (0.3.0 and 0.5.0): the French translation is improved, and strings that showed raw are localized. In 0.5.0, the French Formidable difficulty is « Exceptionnel ».
 
 ## For macro and module authors
 - **0.4.0**: the sheets are ApplicationV2 windows. Their render hooks are `renderCharacterSheet`, `renderActorSheetV2`, `renderDocumentSheetV2` and `renderApplicationV2`, with an `HTMLElement`, instead of `renderActorSheet` and `renderItemSheet` with jQuery.
