@@ -15,6 +15,10 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Pool Modification sources** (0.5.0): in the Dice Prompt, the name of a Pool Modification that comes from a talent, an item or an effect opens its sheet, without closing the prompt. Manual Changes come below the effects' modifications, and always show.
 - **Uncoupled skills** (0.4.0): under the Uncoupling Skills from Characteristics rule, every skill check rolls with a characteristic.
 - **Hand-typed formulas** (0.3.1): a formula that repeats a die, such as `2da + 1da`, keeps the symbols of every term.
+- **Default difficulty of a skill** (0.7.0): a skill of the Skills Compendium can carry its own Default Difficulty (Average on Brawl and Melee), which its checks open at. A character's skill shows it, and its Initiative, read-only.
+- **Story Points from the Dice Prompt** (0.7.0): the roller spends a Story Point from the Dice Prompt to upgrade their ability once, and a GM a player's point to upgrade the difficulty; an Impossible task costs a point and takes no other spend. The Story Point rows' dice show in their colours.
+- **Encumbrance and weapon damage** (0.7.0): a character over their encumbrance threshold adds a Setback die per point over to their Agility and Brawn checks; a weapon with minor damage adds a Setback die to its attacks, with moderate damage a Difficulty die.
+- **Descriptions in the Dice Prompt** (0.7.0): a Pool Modification row that comes from a quality or an attachment shows its description.
 
 ## Combat
 - **Initiative Slots** (0.4.0): the Foundry v13 Combat Tracker lists Initiative Slots. A Claim of a slot already claimed, or by a combatant that already acted, is refused.
@@ -26,7 +30,10 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Story Points** (0.5.0): with several GMs connected, a player's Story Point spend is written once.
 - **Acting GM** (0.6.0): when an action the GM carries out for a player fails, such as a Story Point spend or a Claim, the player is told why.
 - **Expired effects** (0.4.0): an effect whose duration in rounds or turns has run out stops applying.
-- **Defense** (0.4.0): an attack against a vehicle adds its defense and its target effects, and an Adversary's defense is capped at 4.
+- **Defense** (0.4.0): an attack against a vehicle adds its defense and its target effects, and an Adversary's defense is capped at 4. In 0.7.0, cover, Guarded Stance and armor don't add up: the actor keeps the best; an Adversary's sheet shows its defense in play beside its stat block's.
+- **Maneuvers and states** (0.7.0): Aim, Guarded Stance, cover and prone apply to combat checks. The Combat tab puts them on and takes them off, Aim and Guarded Stance included, with the token's states (Immobilized, Disoriented, Staggered…), which the token's status menu lists first.
+- **Thresholds** (0.7.0): a character past their wound or strain threshold, or a nemesis past their strain threshold, is marked Incapacitated; a rival or a nemesis past their wound threshold is defeated. A character going past their wound threshold is offered a Critical Injury in the chat.
+- **Critical Injuries** (0.7.0): a Critical Injury rolls on the world's Roll Table, from the attack card or the Combat tab, with the weapon's qualities' bonus, against the target the attack was rolled against.
 
 ## Weapons and equipment
 - **Weapon Profiles** (0.5.0): a weapon can have extra profiles, such as a dagger that is also thrown, each with its own skills, damage, Critical rating, range and qualities. Each profile has its own attack row. The weapon stays one item, with one Encumbrance and one Equipment State.
@@ -37,6 +44,19 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Containers** (0.4.0): nested containers no longer freeze the sheet.
 - **Inventory** (0.5.0): a right-click on a row opens its menu under the pointer, and an item dropped on a row goes before or after it. In 0.6.0, the currency and encumbrance row sits at the bottom of the Inventory tab.
 - **Attacks** (0.6.0): a weapon attacks from the Combat tab, no longer from the inventory.
+- **Qualities** (0.7.0): a quality dropped on a weapon or an armor is copied whole, its Active Effects scaled by its rank, and a quality's Item Changes count once, on the Weapon Profile that carries it. A prone character's own melee attacks take a Setback die.
+- **Attachments** (0.7.0): an attachment installs on a weapon or an armor and takes its Hard Points, which the sheet shows. Its effects can change the item itself: damage, Critical rating, soak, defense, encumbrance.
+
+## Magic
+- **Spells** (0.7.0): spells and their Additional Effects are items, shown in a Magic tab that the sheet's menu can hide. A spell's row lists its effects by name, with their description as a tooltip.
+- **Casting** (0.7.0): a spell is cast from the Magic tab, its Additional Effects ticked in the Dice Prompt, some more than once (Range…); the difficulty follows the effects and the roller's changes, up to Formidable, and the caster suffers the strain.
+- **Magic attacks and the Heal spell** (0.7.0): an attack spell makes a magic attack, and the Heal spell heals as a Medicine check does.
+
+## Healing and recovery
+- **Medicine** (0.7.0): the Medicine button of the Skills tab heals a patient (a character, or a rival or nemesis of the scene) at the difficulty of their state of health, two more on oneself. The healing card is applied once, by the healer who rolled or the patient's owner, through the GM.
+- **Rest** (0.7.0): End of encounter recovers strain, with the better of Discipline and Cool; a night's rest recovers all strain and a wound.
+- **Healing skills** (0.7.0): the skill item marks the skills that heal wounds and recover strain.
+- **Critical Injuries** (0.7.0): a character heals their own with the weekly Resilience check from its name, or with Medicine, two levels harder, from the button beside it.
 
 ## Characters and advancement
 - **Character Creation** (0.4.0): characteristics can only be raised before the first XP award, and a skill rank bought then can't go above 2. A characteristic is raised from its base rating, without its Active Effects.
@@ -60,6 +80,7 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Style** (0.3.1): a world setting, chosen by the GM for every user, with a Realms of Terrinoth color variant.
 - **Validated settings** (0.6.0): an invalid value for a setting is refused before it is stored.
 - **Magical Girl symbols** (removed in 0.6.0): the client setting, the font and the Dice So Nice dice are gone. A player who had picked those dice rolls Dice So Nice's standard ones.
+- **Critical Injury Table** (0.7.0): a world setting, empty until the GM picks one of the world's Roll Tables.
 
 ## Look and feel
 - **Palette** (0.3.0): the system's colors are CSS custom properties (`--genesys-<name>`) that a world or a module can override.
@@ -78,7 +99,7 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Headings** (0.4.0 and 0.5.0): rich-text headings look like Foundry's AppV1 windows. In 0.5.0, h3 and h4 have a thin rule below them in sheets, chat cards and journal text pages, and h4 is a little larger than the text.
 - **Dice and links in text** (0.5.0): core dice (`/r 6d6`) keep Foundry's digits, Genesys glyphs are centred on the text's capitals, and content links on two lines no longer overlap.
 - **Minimized sheets** (0.4.0): a minimized sheet collapses to its header.
-- **Translations** (0.3.0 and 0.5.0): the French translation is improved, and strings that showed raw are localized. In 0.5.0, the French Formidable difficulty is « Exceptionnel ».
+- **Translations** (0.3.0 and 0.5.0): the French translation is improved, and strings that showed raw are localized. In 0.5.0, the French Formidable difficulty is « Exceptionnel ». In 0.7.0, the French names follow the French edition for guarded stance, cover, strategic range, attachments (« Amélioration ») and spell actions (Annulation, Augmentation, Guérison).
 
 ## For macro and module authors
 - **0.4.0**: the sheets are ApplicationV2 windows. Their render hooks are `renderCharacterSheet`, `renderActorSheetV2`, `renderDocumentSheetV2` and `renderApplicationV2`, with an `HTMLElement`, instead of `renderActorSheet` and `renderItemSheet` with jQuery.
@@ -87,3 +108,4 @@ This page lists what changed for players and GMs since this fork took over the s
 - **0.5.0**: a document's `system` is its subtype's DataModel; the `systemData` getters are gone.
 - **0.6.0**: a combat's Claims and Extra Slots are `system.claims` and `system.extraSlots`, and a combatant's Initiative Skill `system.initiativeSkill`, rather than `flags.genesys.*`. A world migration moves them: back up your world before updating, as going back to 0.5.x afterwards shows those combats without them.
 - **0.6.0**: the `genesys.useMagicalGirlSymbols` setting, the "Magical Girl Symbols" font and the `genesys-mg` Dice So Nice system are gone; a macro reading the setting throws.
+- **0.7.0**: a weapon's damage and Critical rating, and an armor's soak, defense and encumbrance, include their attachments' and qualities' effects in prepared data. A Prone state put on before the update keeps Foundry's data, without its dice, until it is turned off and on again. World migration 7 rewrites the In Cover and Guarded Stance effects of 0.7.0-rc.1 to provide defense.
