@@ -85,16 +85,16 @@ This page lists what changed for players and GMs since this fork took over the s
 
 ## Look and feel
 - **Palette** (0.3.0): the system's colors are CSS custom properties (`--genesys-<name>`) that a world or a module can override.
-- **Dark theme** (0.7.1): the sheets, prompts, chat cards, Combat Tracker and Genesys tooltip follow Foundry's light or dark theme, in both Styles. Foundry v14 starts in its dark theme; a sheet takes the light one alone from its configuration.
+- **Dark theme** (0.7.1): the sheets, prompts, chat cards, Combat Tracker and Genesys tooltip follow Foundry's light or dark theme, in both Styles. Foundry v14 starts in its dark theme; a sheet takes the light one alone from its configuration. In 0.7.3, a check's card keeps the light dice's symbols dark in the dark theme, and every symbol inside its die.
 - **Roll cards** (0.7.1): a roll card's blocks line up with their headings, evenly spaced, and its dice no longer touch the Dice heading.
 - **Icons** (0.3.1): the system only uses FontAwesome Free icons, so a few sheet icons changed (injuries, inventory, weapons, careers).
 - **Counters** (0.6.0): quantity, damage, wounds, strain, hull trauma and system strain are compact steppers, whose − and + show under the pointer. A right-click on a counter takes nothing off: it opens its row's menu.
 - **Row menus** (0.6.0): every row has a ⋮ menu of its actions, also opened by a right-click on the row or from the keyboard, and shown over everything else in its sheet.
 - **Keyboard and screen readers** (0.6.0): every sheet action is a focusable button with a name, every sheet shows a focus ring, follows reduced motion and has accessible tabs, Escape closes a menu without closing the sheet, every prompt is answered from the keyboard and every field has a label. Dice symbols and pools read in words, to a screen reader and in their tooltips.
 - **Contrast** (0.6.0): text reaches the WCAG ratios in both Styles, a Container's contents and the super-characteristic star included, and no meaning rests on color alone.
-- **Descriptions** (0.5.0): an expanded row shows its whole description, however long, and a Combat tab or Talents tab row opens its description from a chevron. Descriptions, Pool Modifications and a Container's contents fold in one quick motion. In 0.6.0, every description folds with the same chevron.
+- **Descriptions** (0.5.0): an expanded row shows its whole description, however long, and a Combat tab or Talents tab row opens its description from a chevron. Descriptions, Pool Modifications and a Container's contents fold in one quick motion. In 0.6.0, every description folds with the same chevron. In 0.7.3, the Pool Modifications no longer fold, and their setting is gone.
 - **Sheet height** (0.5.0): a sheet opens at its content's height, and an item sheet at three quarters of the screen at most, then scrolls. In 0.6.0, an item sheet opens at 560×440.
-- **One look** (0.6.0): Weapon Profile stats, section headings and empty lists look the same on every sheet.
+- **One look** (0.6.0): Weapon Profile stats, section headings and empty lists look the same on every sheet. In 0.7.3, the Dice Prompt's Pool Modifications, Additional Effects and Story Points share one layout, with what each row adds to the pool in one column, and its Roll and Cancel buttons match.
 - **Story Point tracker** (0.5.0): the Player and GM pools are one pill at the top, beside the sidebar. The GM's count input closes on the same number.
 - **Text editor** (0.5.0): sheets edit rich text in Foundry's own editor (toolbar, edit button on hover, Ctrl+S).
 - **Confirmations** (0.5.0): deleting an item or lowering a skill asks first. In 0.6.0, every deletion confirms through one dialog.
