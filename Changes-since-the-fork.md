@@ -3,6 +3,7 @@ This page lists what changed for players and GMs since this fork took over the s
 ## Foundry versions
 - **Foundry v13** (0.4.0): the sheets are rebuilt as ApplicationV2 windows, and run on Foundry v12 and v13.
 - **Foundry v14** (0.5.0): the system runs on Foundry v13 and v14, and no longer on v12. A world still on Foundry v12 stays on 0.4.x: see [Foundry versions](https://github.com/kornifex/FVTT-Genesys#foundry-versions) in the README.
+- **Foundry v14 only** (0.7.1): the system runs on Foundry v14, and no longer on v13. A world still on Foundry v13 stays on 0.7.0, the same way.
 - **Detached windows** (0.5.0): on Foundry v14, a sheet and the Dice Roller work detached into their own window.
 
 ## Dice and checks
@@ -11,7 +12,7 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Silhouette** (0.5.0): characters and Adversaries have a Silhouette, 1 by default. An attack against a target two or more points larger is one difficulty easier, and against a target two or more points smaller, one difficulty harder.
 - **Unranked Skill Checks** (0.3.0 for Adversaries, 0.4.0 for every actor): an actor can roll a skill of the Skills Compendium it doesn't have. The dice come from the skill's characteristic alone, but Pool Modifications for that skill still apply. The Dice Prompt lists it as "Unranked".
 - **Check links** (0.4.0): the links of the `@check` enricher roll from journal entries, chat messages and item sheets. When a link upgrades a difficulty with no Difficulty die left to upgrade, a Difficulty die is added.
-- **Pool Modifications** (0.4.0): they apply to every initiative roll, and update when the characteristic changes in the Dice Prompt. In 0.5.0, each one turns on and off alone, even when another effect has the same name.
+- **Pool Modifications** (0.4.0): they apply to every initiative roll, and update when the characteristic changes in the Dice Prompt. In 0.5.0, each one turns on and off alone, even when another effect has the same name. In 0.7.1, an effect's Pool Modification has its own change type, Modify Dice Pool.
 - **Pool Modification sources** (0.5.0): in the Dice Prompt, the name of a Pool Modification that comes from a talent, an item or an effect opens its sheet, without closing the prompt. Manual Changes come below the effects' modifications, and always show.
 - **Uncoupled skills** (0.4.0): under the Uncoupling Skills from Characteristics rule, every skill check rolls with a characteristic.
 - **Hand-typed formulas** (0.3.1): a formula that repeats a die, such as `2da + 1da`, keeps the symbols of every term.
@@ -33,7 +34,7 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Defense** (0.4.0): an attack against a vehicle adds its defense and its target effects, and an Adversary's defense is capped at 4. In 0.7.0, cover, Guarded Stance and armor don't add up: the actor keeps the best; an Adversary's sheet shows its defense in play beside its stat block's.
 - **Maneuvers and states** (0.7.0): Aim, Guarded Stance, cover and prone apply to combat checks. The Combat tab puts them on and takes them off, Aim and Guarded Stance included, with the token's states (Immobilized, Disoriented, Staggered…), which the token's status menu lists first.
 - **Thresholds** (0.7.0): a character past their wound or strain threshold, or a nemesis past their strain threshold, is marked Incapacitated; a rival or a nemesis past their wound threshold is defeated. A character going past their wound threshold is offered a Critical Injury in the chat.
-- **Critical Injuries** (0.7.0): a Critical Injury rolls on the world's Roll Table, from the attack card or the Combat tab, with the weapon's qualities' bonus, against the target the attack was rolled against.
+- **Critical Injuries** (0.7.0): a Critical Injury rolls on the world's Roll Table, from the attack card or the Combat tab, with the weapon's qualities' bonus, against the target the attack was rolled against. In 0.7.1, Vicious adds its bonus through its quality's effect, whatever the quality is called, and an effect's change to Critical Injury rolls keeps its value once saved.
 
 ## Weapons and equipment
 - **Weapon Profiles** (0.5.0): a weapon can have extra profiles, such as a dagger that is also thrown, each with its own skills, damage, Critical rating, range and qualities. Each profile has its own attack row. The weapon stays one item, with one Encumbrance and one Equipment State.
@@ -48,7 +49,7 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Attachments** (0.7.0): an attachment installs on a weapon or an armor and takes its Hard Points, which the sheet shows. Its effects can change the item itself: damage, Critical rating, soak, defense, encumbrance.
 
 ## Magic
-- **Spells** (0.7.0): spells and their Additional Effects are items, shown in a Magic tab that the sheet's menu can hide. A spell's row lists its effects by name, with their description as a tooltip.
+- **Spells** (0.7.0): spells and their Additional Effects are items, shown in a Magic tab that the sheet's menu can hide. A spell's row lists its effects by name, with their description as a tooltip. In 0.7.1, an Additional Effect is renamed on its spell's sheet.
 - **Casting** (0.7.0): a spell is cast from the Magic tab, its Additional Effects ticked in the Dice Prompt, some more than once (Range…); the difficulty follows the effects and the roller's changes, up to Formidable, and the caster suffers the strain.
 - **Magic attacks and the Heal spell** (0.7.0): an attack spell makes a magic attack, and the Heal spell heals as a Medicine check does.
 
@@ -84,6 +85,8 @@ This page lists what changed for players and GMs since this fork took over the s
 
 ## Look and feel
 - **Palette** (0.3.0): the system's colors are CSS custom properties (`--genesys-<name>`) that a world or a module can override.
+- **Dark theme** (0.7.1): the sheets, prompts, chat cards, Combat Tracker and Genesys tooltip follow Foundry's light or dark theme, in both Styles. Foundry v14 starts in its dark theme; a sheet takes the light one alone from its configuration.
+- **Roll cards** (0.7.1): a roll card's blocks line up with their headings, evenly spaced, and its dice no longer touch the Dice heading.
 - **Icons** (0.3.1): the system only uses FontAwesome Free icons, so a few sheet icons changed (injuries, inventory, weapons, careers).
 - **Counters** (0.6.0): quantity, damage, wounds, strain, hull trauma and system strain are compact steppers, whose − and + show under the pointer. A right-click on a counter takes nothing off: it opens its row's menu.
 - **Row menus** (0.6.0): every row has a ⋮ menu of its actions, also opened by a right-click on the row or from the keyboard, and shown over everything else in its sheet.
@@ -109,3 +112,4 @@ This page lists what changed for players and GMs since this fork took over the s
 - **0.6.0**: a combat's Claims and Extra Slots are `system.claims` and `system.extraSlots`, and a combatant's Initiative Skill `system.initiativeSkill`, rather than `flags.genesys.*`. A world migration moves them: back up your world before updating, as going back to 0.5.x afterwards shows those combats without them.
 - **0.6.0**: the `genesys.useMagicalGirlSymbols` setting, the "Magical Girl Symbols" font and the `genesys-mg` Dice So Nice system are gone; a macro reading the setting throws.
 - **0.7.0**: a weapon's damage and Critical rating, and an armor's soak, defense and encumbrance, include their attachments' and qualities' effects in prepared data. A Prone state put on before the update keeps Foundry's data, without its dice, until it is turned off and on again. World migration 7 rewrites the In Cover and Guarded Stance effects of 0.7.0-rc.1 to provide defense.
+- **0.7.1**: Foundry v14 only. An expired effect is marked in `duration.expired`, no longer `flags.genesys.expired` (world migration 8). Vicious adds to Critical Injury rolls through a `genesys.critical.inflicted` change on its quality's effect, no longer through its name (world migration 9 gives that effect to the Vicious quality and the weapons that have it). A Pool Modification change has the type `genesys.poolModification` rather than Foundry's custom type (world migration 10). In the dark theme, the Palette's paper and text roles are redefined on `.theme-dark`, so a world overriding them on `:root` only recolours the light sheets.
