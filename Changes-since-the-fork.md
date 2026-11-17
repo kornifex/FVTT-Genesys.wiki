@@ -86,7 +86,7 @@ This page lists what changed for players and GMs since this fork took over the s
 ## Look and feel
 - **Palette** (0.3.0): the system's colors are CSS custom properties (`--genesys-<name>`) that a world or a module can override.
 - **Dark theme** (0.7.1): the sheets, prompts, chat cards, Combat Tracker and Genesys tooltip follow Foundry's light or dark theme, in both Styles. Foundry v14 starts in its dark theme; a sheet takes the light one alone from its configuration. In 0.7.3, a check's card keeps the light dice's symbols dark in the dark theme, and every symbol inside its die.
-- **Roll cards** (0.7.1): a roll card's blocks line up with their headings, evenly spaced, and its dice no longer touch the Dice heading.
+- **Roll cards** (0.7.1): a roll card's blocks line up with their headings, evenly spaced, and its dice no longer touch the Dice heading. In 0.7.4, a rolled die's symbols sit in the middle of the die.
 - **Icons** (0.3.1): the system only uses FontAwesome Free icons, so a few sheet icons changed (injuries, inventory, weapons, careers).
 - **Counters** (0.6.0): quantity, damage, wounds, strain, hull trauma and system strain are compact steppers, whose − and + show under the pointer. A right-click on a counter takes nothing off: it opens its row's menu.
 - **Row menus** (0.6.0): every row has a ⋮ menu of its actions, also opened by a right-click on the row or from the keyboard, and shown over everything else in its sheet.
