@@ -107,7 +107,7 @@ This page lists what changed for players and GMs since this fork took over the s
 - **Headings** (0.4.0 and 0.5.0): rich-text headings look like Foundry's AppV1 windows. In 0.5.0, h3 and h4 have a thin rule below them in sheets, chat cards and journal text pages, and h4 is a little larger than the text.
 - **Dice and links in text** (0.5.0): core dice (`/r 6d6`) keep Foundry's digits, Genesys glyphs are centred on the text's capitals, and content links on two lines no longer overlap.
 - **Minimized sheets** (0.4.0): a minimized sheet collapses to its header.
-- **Translations** (0.3.0 and 0.5.0): the French translation is improved, and strings that showed raw are localized. In 0.5.0, the French Formidable difficulty is « Exceptionnel ». In 0.7.0, the French names follow the French edition for guarded stance, cover, strategic range, attachments (« Amélioration ») and spell actions (Annulation, Augmentation, Guérison).
+- **Translations** (0.3.0 and 0.5.0): the French translation is improved, and strings that showed raw are localized. In 0.5.0, the French Formidable difficulty is « Exceptionnel ». In 0.7.0, the French names follow the French edition for guarded stance, cover, strategic range, attachments (« Amélioration ») and spell actions (Annulation, Augmentation, Guérison). In 0.8.2, Équipé, Équipement and Équipage take their accent, and Wearable Gear's French labels follow the Equipped state: « S'équipe » and « Encombrement équipé ».
 
 ## For macro and module authors
 - **0.4.0**: the sheets are ApplicationV2 windows. Their render hooks are `renderCharacterSheet`, `renderActorSheetV2`, `renderDocumentSheetV2` and `renderApplicationV2`, with an `HTMLElement`, instead of `renderActorSheet` and `renderItemSheet` with jQuery.
