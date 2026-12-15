@@ -54,7 +54,7 @@ This page lists what changed for players and GMs since this fork took over the s
 
 ## Magic
 - **Spells** (0.7.0): spells and their Additional Effects are items, shown in a Magic tab that the sheet's menu can hide. A spell's row lists its effects by name, with their description as a tooltip. In 0.7.1, an Additional Effect is renamed on its spell's sheet. In 0.7.2, a spell names the skill whose ranks its Additional Effects' qualities count, Knowledge by default, which a player changes on their character's spell (Knowledge (Lore) in Realms of Terrinoth, say); an Additional Effect names none.
-- **Casting** (0.7.0): a spell is cast from the Magic tab, its Additional Effects ticked in the Dice Prompt, some more than once (Range…); the difficulty follows the effects and the roller's changes, up to Formidable, and the caster suffers the strain.
+- **Casting** (0.7.0): a spell is cast from the Magic tab, its Additional Effects ticked in the Dice Prompt, some more than once (Range…); the difficulty follows the effects and the roller's changes, up to Formidable, and the caster suffers the strain. In 1.0.1, a difficulty the roller lowers by hand frees as much room for Additional Effects under Formidable, as Signature Spell needs (Realms of Terrinoth p. 89); a raise frees none.
 - **Magic attacks and the Heal spell** (0.7.0): an attack spell makes a magic attack, and the Heal spell heals as a Medicine check does.
 
 ## Healing and recovery
